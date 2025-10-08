@@ -1,0 +1,689 @@
+*{
+    margin: 0;
+    padding: 0;
+       font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+      text-decoration: none;
+      list-style: none;
+      box-sizing: border-box;
+      
+}
+
+
+/* custom style */
+
+/* nav-style- start */
+.nav{
+    background-color: rgb(15, 4, 22);
+    width: 100%;
+    color: white;
+
+
+
+}
+.inner-nav{
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+
+}
+
+.nav ul {
+    margin-left: 50%;
+    font-size: 20px;
+    text-align: center;
+    /* background-c olor: red; */
+}
+.text a {
+    color: white;
+    font-size: 30px;
+}
+.it {
+     color: orangered;
+}
+
+.nav ul li  a{
+    margin-left: 10px;
+    color: white;
+
+}
+
+/* nav-style- end */
+
+
+
+
+/* homepage-style- start */
+
+.bgImg{
+    /* background-color: red; */
+    background-image: url(../imges/wallpaperflare.com_wallpaper\ \(10\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:  center center;
+    /* height: 100vh; */
+    width: 100%;
+
+}
+.container{
+
+    width: 40%;
+    margin-right: auto;
+    padding: 50px;
+    color: white;
+    font-size: 20px;
+    
+    
+}
+.container button{
+    font-weight: bold;
+    color: white    ;
+    padding: 10px 10px; 
+    border-color: white;
+    border-style: solid;
+    background-color: transparent;
+    border-radius: 2px;
+    /* border-style:; */
+    cursor: pointer;
+    margin: 20px;
+    
+}
+
+
+.layer{
+
+  background-color: rgba(0, 0, 0, 0.44);
+  width: 100%;
+}
+.d-inline-block{
+    display: inline-block;
+}
+.forme h2 {
+    text-align: center;
+}
+.line{
+    width: 70px;
+    margin: 20px;
+
+}
+
+
+.little-p{
+    font-weight: 100;
+}
+.forme{
+    background-color: red;
+    width: 30%;
+    margin-left: 20%;
+    
+    color: white;
+    font-size: 20px;
+    background-color: white;
+    
+}
+.form-headline{
+background-color: rgb(177, 178, 179);
+padding: 3px;
+
+color: black;
+}
+.inp{
+    width: 100%;
+    /* border-radius: 10px  ; */
+    border: none;
+    padding: 10px ;
+    border-bottom: 2px solid;
+    margin: 10px 0;
+}
+
+.form-submit{
+background-color: orangered;
+font-size: 15px;
+font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+/* homepage-style-end */
+
+/* first-page-start  */
+.first-page{
+    width: 100%;
+    /* background-color: aquamarine;     */
+    border: 1px solid gray ;
+}
+.f-p-n-text h3 {
+    font-size: 40px;
+
+}
+.f-p-n-logo{
+    /* width: 10px; */
+    /* background-color: red; */
+    margin-left: 10%;
+
+}
+.first-page-nav{
+    width: 80%;
+    margin: auto;
+    /* border-bottom : 2px solid  ; */
+    
+}
+.logos{
+    /* background-color: beige; */
+    font-size: 60px;
+    
+    color: rgb(117, 117, 117);
+}
+
+/* frist-page-end  */
+
+
+
+ /* second-page-start  */
+ .second-page{
+    
+    background-color: rgb(238, 238, 238);
+ }
+.containers{
+    margin: auto;
+    
+    width: 90%; 
+    /* background-color: red; */
+}
+
+.box{
+    padding: 4% 0;
+    text-align: center;
+        width: 120px;
+    height: 100px;
+    background-color: rgb(37, 37, 37);
+    color: white;
+    margin: 1% 0 ;
+}
+.box1{
+    /* padding: 2%; */
+    background-color: orangered;
+}.sec-page-boxs{
+    width: 30%;
+    /* background-color: red; */
+    display: inline-block;
+}
+
+
+.sec-page-text{
+    /* margin-right: 1%; */
+    width: 30%;
+    /* background-color: rgb(0, 0, 0); */
+   
+display: inline-block;
+}
+.sec-page-text h1{
+margin: 10% 0;
+/* font-weight: 500; */
+}
+
+.sec-page-text button{
+    width: 120px;
+    height: 50px;
+    border: solid 2px orangered;
+    border-radius: 5px ;
+    color: white;
+    background-color: orangered;
+    margin:  12%   0;
+    cursor: pointer;
+}
+
+.sec-page-text p{
+  color: #494949;
+
+}
+
+.sec-page-imge{
+    width: 20%;
+    margin: 4% 4% 0  10%;
+    background-color: red;
+}
+
+.sec-page-imge img{
+    width: 100%;
+    display: inline-block;
+}
+/* second-page-end */
+/* third-page-first */
+.third-container{
+    width: 90%;
+    margin: auto;
+    /* background-color: red;    */
+}
+
+.third-page-imge{
+    
+    width: 30%;
+/* background-color: #494949; */
+margin: 2%;
+display: inline-block;
+}
+.third-page-imge img{
+    width: 100%;
+    display: inline-block;
+    padding: 10%;
+}
+.third-page-text{
+    /* background-color: goldenrod;  */
+display: inline-block    ;
+    width: 35%;
+margin:  15%;
+
+margin-bottom: 100px;
+
+    
+}
+.third-page-text h1{
+    margin: 5% 0  5%  5%;
+}
+.third-page-text hr{
+    width: 100px;
+    height: 2px;
+    margin : 5%;
+    background-color: #ff7b00;
+    border: none;
+}
+.third-page-text p{
+    margin: 5%;
+}
+
+.third-page-text .logo{
+    margin: 12%;
+    /* padding: 5%; */
+    /* background-color: aqua; */
+    /* width: 50%; */
+}
+.third-page-text .logo i{
+    width: 50px;
+    height: 50px;
+    /* background-color: red; */
+    border-radius: 50px ;
+    border: 2px solid orangered;
+    text-align: center;
+    padding: 4% ;
+    color: orangered;
+}
+
+/* third-page-end */
+
+
+
+
+
+/* page-four-start */
+.four-container{
+    width: 90%;
+    margin: auto;
+    /* background-color: red;    */
+}
+.four-page{
+    background-color: gainsboro;
+}
+
+.four-page-imge{
+    
+    width: 30%;
+/* background-color: #494949; */
+margin: 2%;
+display: inline-block;
+}
+.four-page-imge img{
+    width: 100%;
+    display: inline-block;
+    padding: 10%;
+}
+.four-page-text{
+    /* background-color: goldenrod;  */
+display: inline-block    ;
+    width: 35%;
+margin:  15%;
+
+margin-bottom: 100px;
+
+    
+}
+.four-page-text h1{
+    margin: 5% 0  5%  5%;
+}
+.four-page-text hr{
+    width: 100px;
+    height: 2px;
+    margin : 5%;
+    background-color: #ff7b00;
+    border: none;
+}
+.four-page-text p{
+    margin: 5%;
+}
+
+.four-page-text .logo{
+    margin: 12%;
+    /* padding: 5%; */
+    /* background-color: aqua; */
+    /* width: 50%; */
+}
+.four-page-text .logo i{
+    font-size: 20px;
+
+    width: 50px;
+    height: 50px;
+    /* background-color: red; */
+    border-radius: 50px ;
+    border: 2px solid orangered;
+    text-align: center;
+    padding: 3% 0 ;
+    color: orangered;
+}
+
+/* page-four-end */
+
+
+/* page-five-start */
+.page-five{
+    text-align: center;
+    margin-top: 2%;
+
+}
+.page-five hr{
+   
+        width: 80px;
+    height: 2px;
+    margin : 2% 47% ;
+    background-color: #ff7b00;
+    border: none;
+}
+.page-five p{
+  color: #494949;
+  margin: 2%;
+}
+.page-five-container{
+    width: 80%;
+    margin: auto;
+    /* background-color: #ff7b00; */
+}
+
+.card1{
+    width: 33%;
+    padding: 5%;
+    /* margin: 2%; */
+}
+.card1 i{
+    font-size: 20px;
+    color: #ff7b00;
+    margin: 7%;
+    padding: 7% 0;
+    width: 70px;
+    height: 70px;
+    /* background-color: blueviolet; */
+    border-radius: 50% ;
+    border: solid orange 4px;
+}
+.card1 h3 {
+    font-size: 22px;
+}
+/* page-five-end */
+
+
+
+
+/* page-six-start */
+.page-six{
+    margin: 2% 0;
+    text-align: center;
+     background-color: #f5f5f5;
+}
+.page-six hr{
+          width: 80px;
+    height: 2px;
+    margin : 2% 47% ;
+    background-color: #ff7b00;
+    border: none;
+}
+.page-six p{
+    color: #808080;
+}
+.page-six-containers{
+width: 80%;
+margin: auto;
+}
+.tables{
+    background-color: rgb(243, 243, 243);
+    /* margin: 2%; */
+
+}
+.table1{
+    width: 30%;
+    display: inline-block;
+    /* background-color: red; */
+    margin: 2%;
+}
+.table1 h3{
+    color: white;
+    width: 100%;
+    height: 60px;
+    padding:5% ;
+    background-color: rgb(49, 49, 49);
+}
+.table-p{
+    width: 100%;
+    height: 80px;
+    /* padding: 6%; */
+    background-color: rgb(49, 49, 49);
+    color: white;
+}
+.table-p span{
+    font-size: 50px;
+    
+}
+.table-ul li{
+    background-color: white;
+    padding: 2%;
+    height: 50px;
+    /* border-radius: 50%; */
+    border-bottom:  solid 2px rgb(216, 216, 216);
+    color: #808080;
+}
+
+.table2{
+    margin: 4% 0  0  0;
+    /* background-color: red; */
+    
+}
+.table2 .li1{
+    width: 100%;
+    background-color: orangered;
+    color: white
+    ;
+}
+
+/* page-six-end */
+
+/* page-seven-start */
+.page-seven{
+    text-align: center;
+}
+
+.page-seven hr{
+             width: 80px;
+    height: 2px;
+    margin : 2% 47% ;
+    background-color: #ff7b00;
+    border: none;
+
+}
+.page-seven-containers{
+    width: 80%;
+    margin: auto;
+    /* background-color: red; */
+}
+
+.page-seven-card1{
+    display: inline-block;
+    width: 22%;
+    margin-top: 10%;
+    padding: 2% 0;
+    margin: 5%;
+}
+
+.page-seven-card1 p{
+    background-color: #aaaaaa;
+    width: 100%;
+    height: 200px;
+    padding: 7%;
+    
+}
+.page-seven-card1 img {
+    width: 70px;
+    height: 70px;
+    border-radius: 120%;
+    margin-top: 20%;
+    border: solid 3px gray;
+}
+
+/* page-seven-end */
+/* page-eight-start */
+.page-eight{
+     background-image: url(../imges/wallpaperflare.com_wallpaper\ \(10\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:  center center;
+    /* height: 500px; */
+    width: 100%;
+    text-align: center;
+    color: white;
+
+}
+.page-eight hr{
+      width: 90px;
+    height: 4px;
+    margin : 0 2%  2% 47% ;
+    background-color: #ffffff;
+    border: none;
+}
+.page-eight h1{
+    /* background-color: red; */
+    padding: 4%;
+}
+.page-eight-layer{
+     background-color: rgba(0, 0, 0, 0.44);
+         width: 100%;
+
+}
+.page-eight button{
+    font-size: 18px;
+    font-weight: bold;
+    background-color: inherit;
+    border: solid 2px rgb(255, 255, 255);
+    color: white;
+    margin: 5%;
+    width: 120px;
+    height: 50px;
+    cursor: pointer;
+}
+
+/* page-eight-end */
+
+
+/* page-nine-start */
+.page-nine{
+    text-align: center;
+    margin-top: 7%;
+
+}
+.page-nine hr{
+            width: 80px;
+    height: 2px;
+    margin : 2% 47% ;
+    background-color: #ff7b00;
+    border: none;
+
+}
+.page-nine p{
+    color: #808080;
+}
+
+
+.page-nine-containers{
+    width: 80%;
+    /* background-color: orangered; */
+    margin: auto;
+}
+
+.page-nine-form input{
+        width: 100%;
+    /* border-radius: 10px  ; */
+    /* margin-right: 5%; */
+    border: none;
+    font-size: 15px;
+    padding: 2%;
+    
+    border-bottom: 2px solid;
+    
+    background-color: inherit;
+}
+.page-nine-form textarea{
+    font-size: 15px;
+    padding: 5%;
+    border: none;
+    
+    border-bottom: 2px solid;
+    
+    background-color: inherit;
+}
+.part-one{
+    
+    width: 50%;
+    margin-right:4% ;
+    /* padding: 10%; */
+    /* background-color: red; */
+}
+.part-two{
+    width: 50%;
+    /* margin-left: 4%; */
+}
+.page-nine-containers button{
+       font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(230, 109, 65);
+    border: solid 2px rgb(255, 255, 255);
+    color: white;
+    border-radius: 10px;
+    margin: 5%;
+    width: 180px;
+    height: 70px;
+    cursor: pointer;
+
+}
+/* page-nine-end */
+
+/* footer-start */
+.footer{
+    width: 100%;
+    height: 120px;
+    background-color: #1a1919;
+    margin-top: 10%;
+    text-align: center;
+    
+
+}
+.footer p {
+    color: #808080;
+}
+.footer-logo {
+    width: 100%;
+}
+.footer-logo i {
+    font-size: 45px;
+    color: #969696;
+    display: inline-block;
+    /* width: 100%; */
+    margin: 1%;
+    /* background-color: red; */
+}
+/* footer-end */
